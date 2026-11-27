@@ -1,0 +1,5 @@
+payment_method,submitted_orders,failures,failure_pct
+UPI,33796,1202,3.56
+Meal Card,17657,615,3.48
+Card,9630,360,3.74
+Cash,3954,15,0.38

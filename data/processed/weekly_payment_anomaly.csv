@@ -1,0 +1,344 @@
+week_start,site_name,device,submitted_orders,failures,failure_pct,prior_pct,change_pp
+2026-05-11,Maple Business Centre,Android,470,123,26.17,3.65,22.52
+2026-03-23,Lotus Research Park,Web,50,4,8.0,0.0,8.0
+2026-04-27,Orchid Tech Park,Kiosk,69,5,7.25,0.0,7.25
+2026-03-23,Pine Institute,iOS,65,5,7.69,1.69,6.0
+2026-03-30,Cedar University,Web,80,7,8.75,2.78,5.97
+2026-05-18,Lotus Research Park,Kiosk,71,5,7.04,1.47,5.57
+2026-03-02,Cedar University,Android,167,12,7.19,1.76,5.42
+2026-03-02,Pine Institute,Android,99,5,5.05,0.0,5.05
+2026-02-02,Maple Business Centre,Web,61,3,4.92,0.0,4.92
+2026-06-22,Pine Institute,iOS,139,9,6.47,1.64,4.84
+2026-03-09,Lotus Research Park,iOS,83,4,4.82,0.0,4.82
+2026-06-22,Pine Institute,Kiosk,63,4,6.35,1.69,4.65
+2026-05-18,Maple Business Centre,Web,172,9,5.23,0.63,4.61
+2026-05-11,Pine Institute,Web,83,5,6.02,1.43,4.6
+2026-06-08,Maple Business Centre,Kiosk,111,8,7.21,2.9,4.31
+2026-02-09,Pine Institute,Android,70,3,4.29,0.0,4.29
+2026-01-26,Maple Business Centre,Android,149,11,7.38,3.13,4.26
+2026-01-26,Lotus Research Park,Android,90,5,5.56,1.59,3.97
+2026-02-09,Maple Business Centre,Android,175,9,5.14,1.47,3.67
+2026-03-09,Lotus Research Park,Android,142,7,4.93,1.32,3.61
+2026-03-23,Orchid Tech Park,Web,83,3,3.61,0.0,3.61
+2026-02-23,Maple Business Centre,Web,61,5,8.2,4.84,3.36
+2026-06-01,Lotus Research Park,Android,386,18,4.66,1.47,3.2
+2026-06-08,Orchid Tech Park,Web,199,12,6.03,2.88,3.15
+2026-05-18,Cedar University,iOS,217,9,4.15,1.01,3.14
+2026-04-27,Cedar University,Web,92,6,6.52,3.41,3.11
+2026-06-15,Lotus Research Park,Web,132,7,5.3,2.21,3.1
+2026-06-29,Maple Business Centre,iOS,92,5,5.43,2.36,3.08
+2026-04-27,Pine Institute,iOS,93,4,4.3,1.23,3.07
+2026-05-25,Cedar University,Web,148,9,6.08,3.1,2.98
+2026-03-16,Maple Business Centre,Web,94,4,4.26,1.32,2.94
+2026-04-13,Pine Institute,Web,68,2,2.94,0.0,2.94
+2026-03-16,Pine Institute,Android,126,6,4.76,1.83,2.93
+2026-06-08,Pine Institute,Android,261,14,5.36,2.44,2.92
+2026-04-06,Pine Institute,iOS,69,2,2.9,0.0,2.9
+2026-01-26,Pine Institute,Android,64,3,4.69,1.82,2.87
+2026-06-29,Lotus Research Park,iOS,55,4,7.27,4.5,2.77
+2026-04-13,Maple Business Centre,iOS,180,8,4.44,1.73,2.71
+2026-06-08,Pine Institute,iOS,132,8,6.06,3.38,2.68
+2026-02-23,Lotus Research Park,iOS,75,2,2.67,0.0,2.67
+2026-02-23,Orchid Tech Park,iOS,94,5,5.32,2.67,2.65
+2026-06-15,Orchid Tech Park,iOS,294,17,5.78,3.2,2.58
+2026-06-01,Lotus Research Park,Kiosk,72,3,4.17,1.61,2.55
+2026-04-13,Orchid Tech Park,Kiosk,73,3,4.11,1.59,2.52
+2026-02-02,Cedar University,Android,118,7,5.93,3.45,2.48
+2026-05-11,Orchid Tech Park,Kiosk,104,4,3.85,1.41,2.44
+2026-04-27,Pine Institute,Android,195,6,3.08,0.64,2.44
+2026-04-27,Maple Business Centre,Android,380,14,3.68,1.29,2.39
+2026-06-22,Cedar University,Web,169,6,3.55,1.23,2.32
+2026-06-01,Lotus Research Park,Web,131,5,3.82,1.52,2.3
+2026-03-16,Cedar University,Android,183,9,4.92,2.63,2.29
+2026-04-13,Cedar University,iOS,131,3,2.29,0.0,2.29
+2026-03-02,Maple Business Centre,iOS,130,7,5.38,3.09,2.29
+2026-04-13,Cedar University,Android,264,11,4.17,1.91,2.26
+2026-04-20,Lotus Research Park,Web,81,3,3.7,1.45,2.25
+2026-05-25,Pine Institute,Web,84,5,5.95,3.7,2.25
+2026-06-29,Orchid Tech Park,iOS,79,3,3.8,1.6,2.19
+2026-06-29,Cedar University,Android,134,6,4.48,2.3,2.18
+2026-03-30,Cedar University,iOS,139,6,4.32,2.17,2.14
+2026-02-16,Lotus Research Park,Android,141,8,5.67,3.54,2.13
+2026-04-13,Maple Business Centre,Kiosk,77,4,5.19,3.13,2.07
+2026-06-22,Orchid Tech Park,Android,571,21,3.68,1.65,2.03
+2026-03-02,Cedar University,iOS,99,2,2.02,0.0,2.02
+2026-05-04,Pine Institute,Android,197,10,5.08,3.08,2.0
+2026-03-16,Cedar University,iOS,96,4,4.17,2.17,1.99
+2026-06-29,Orchid Tech Park,Web,57,3,5.26,3.3,1.97
+2026-06-08,Cedar University,Kiosk,104,4,3.85,1.89,1.96
+2026-05-04,Orchid Tech Park,Web,147,8,5.44,3.57,1.87
+2026-06-15,Lotus Research Park,Kiosk,94,3,3.19,1.37,1.82
+2026-05-04,Lotus Research Park,iOS,154,4,2.6,0.78,1.82
+2026-02-16,Pine Institute,Android,82,5,6.1,4.29,1.81
+2026-06-22,Cedar University,iOS,244,10,4.1,2.3,1.8
+2026-05-11,Pine Institute,iOS,111,2,1.8,0.0,1.8
+2026-06-01,Orchid Tech Park,Kiosk,117,5,4.27,2.5,1.77
+2026-05-04,Maple Business Centre,Kiosk,99,5,5.05,3.3,1.75
+2026-06-29,Cedar University,iOS,69,4,5.8,4.1,1.7
+2026-06-22,Maple Business Centre,Kiosk,104,5,4.81,3.13,1.68
+2026-04-20,Cedar University,iOS,152,6,3.95,2.29,1.66
+2026-05-25,Lotus Research Park,iOS,176,8,4.55,2.91,1.64
+2026-04-13,Lotus Research Park,iOS,108,3,2.78,1.15,1.63
+2026-06-15,Pine Institute,Web,77,2,2.6,1.01,1.59
+2026-06-15,Maple Business Centre,Web,194,6,3.09,1.52,1.57
+2026-06-29,Pine Institute,Android,72,3,4.17,2.6,1.56
+2026-06-15,Lotus Research Park,iOS,194,7,3.61,2.06,1.55
+2026-05-11,Cedar University,Web,122,4,3.28,1.74,1.54
+2026-05-04,Lotus Research Park,Android,274,13,4.74,3.26,1.48
+2026-06-22,Lotus Research Park,Android,374,17,4.55,3.11,1.44
+2026-04-20,Lotus Research Park,iOS,119,5,4.2,2.78,1.42
+2026-04-20,Maple Business Centre,Web,138,3,2.17,0.76,1.41
+2026-05-18,Cedar University,Android,422,17,4.03,2.64,1.39
+2026-01-26,Orchid Tech Park,Android,140,7,5.0,3.61,1.39
+2026-03-30,Cedar University,Android,234,9,3.85,2.46,1.38
+2026-05-25,Maple Business Centre,iOS,316,9,2.85,1.49,1.36
+2026-04-20,Cedar University,Web,88,3,3.41,2.06,1.35
+2026-02-09,Orchid Tech Park,iOS,75,2,2.67,1.33,1.33
+2026-06-29,Maple Business Centre,Android,181,8,4.42,3.1,1.32
+2026-06-15,Cedar University,Android,452,23,5.09,3.78,1.31
+2026-06-01,Orchid Tech Park,Web,208,6,2.88,1.57,1.31
+2026-05-25,Pine Institute,iOS,140,4,2.86,1.55,1.31
+2026-05-18,Orchid Tech Park,Web,179,5,2.79,1.49,1.3
+2026-03-09,Lotus Research Park,Web,63,2,3.17,1.89,1.29
+2026-05-11,Cedar University,Kiosk,72,3,4.17,2.9,1.27
+2026-04-06,Orchid Tech Park,iOS,171,6,3.51,2.24,1.27
+2026-06-01,Cedar University,iOS,255,8,3.14,1.89,1.25
+2026-02-02,Orchid Tech Park,Android,128,8,6.25,5.0,1.25
+2026-05-18,Lotus Research Park,Web,113,5,4.42,3.2,1.22
+2026-04-20,Orchid Tech Park,Android,382,16,4.19,2.99,1.2
+2026-06-01,Cedar University,Android,444,14,3.15,1.96,1.19
+2026-05-04,Cedar University,iOS,153,7,4.58,3.4,1.17
+2026-04-06,Lotus Research Park,iOS,87,1,1.15,0.0,1.15
+2026-06-22,Cedar University,Kiosk,89,2,2.25,1.11,1.14
+2026-05-04,Orchid Tech Park,iOS,213,10,4.69,3.57,1.12
+2026-03-30,Lotus Research Park,Android,162,5,3.09,1.97,1.11
+2026-03-23,Maple Business Centre,iOS,155,7,4.52,3.4,1.11
+2026-05-11,Orchid Tech Park,Android,450,15,3.33,2.29,1.05
+2026-04-13,Pine Institute,iOS,76,3,3.95,2.9,1.05
+2026-01-26,Cedar University,Android,116,4,3.45,2.41,1.04
+2026-04-06,Maple Business Centre,Web,103,3,2.91,1.92,0.99
+2026-03-30,Pine Institute,Android,130,6,4.62,3.62,0.99
+2026-03-30,Maple Business Centre,Kiosk,74,2,2.7,1.72,0.98
+2026-02-09,Maple Business Centre,iOS,80,3,3.75,2.78,0.97
+2026-03-16,Cedar University,Web,75,2,2.67,1.72,0.94
+2026-05-11,Lotus Research Park,Web,125,4,3.2,2.27,0.93
+2026-04-06,Lotus Research Park,Web,55,3,5.45,4.55,0.91
+2026-06-22,Orchid Tech Park,Kiosk,106,5,4.72,3.81,0.91
+2026-05-18,Cedar University,Kiosk,79,4,5.06,4.17,0.9
+2026-06-22,Lotus Research Park,iOS,200,9,4.5,3.61,0.89
+2026-04-13,Lotus Research Park,Android,233,8,3.43,2.56,0.87
+2026-03-30,Orchid Tech Park,iOS,134,3,2.24,1.37,0.87
+2026-05-18,Orchid Tech Park,Android,454,19,4.19,3.33,0.85
+2026-05-25,Pine Institute,Android,258,7,2.71,1.86,0.85
+2026-02-09,Lotus Research Park,Android,113,4,3.54,2.7,0.84
+2026-04-27,Lotus Research Park,Web,88,4,4.55,3.7,0.84
+2026-04-27,Orchid Tech Park,iOS,196,7,3.57,2.73,0.84
+2026-04-20,Pine Institute,Web,53,2,3.77,2.94,0.83
+2026-06-01,Maple Business Centre,Web,199,5,2.51,1.71,0.8
+2026-03-09,Maple Business Centre,Android,250,7,2.8,2.05,0.75
+2026-02-23,Maple Business Centre,iOS,97,3,3.09,2.35,0.74
+2026-03-02,Orchid Tech Park,Web,90,4,4.44,3.7,0.74
+2026-06-22,Maple Business Centre,Web,209,8,3.83,3.09,0.73
+2026-04-20,Orchid Tech Park,Web,103,4,3.88,3.16,0.73
+2026-04-13,Maple Business Centre,Android,337,11,3.26,2.54,0.72
+2026-04-13,Pine Institute,Android,136,5,3.68,2.99,0.69
+2026-06-01,Orchid Tech Park,iOS,277,9,3.25,2.59,0.66
+2026-06-08,Cedar University,Android,476,18,3.78,3.15,0.63
+2026-06-15,Maple Business Centre,Android,590,20,3.39,2.77,0.62
+2026-05-11,Lotus Research Park,iOS,157,5,3.18,2.6,0.59
+2026-03-09,Orchid Tech Park,Android,218,6,2.75,2.19,0.57
+2026-06-08,Maple Business Centre,Android,613,17,2.77,2.21,0.56
+2026-06-15,Cedar University,Web,162,2,1.23,0.68,0.55
+2026-01-19,Cedar University,Android,83,2,2.41,1.89,0.52
+2026-06-01,Pine Institute,iOS,148,5,3.38,2.86,0.52
+2026-05-04,Cedar University,Android,341,13,3.81,3.3,0.51
+2026-03-30,Orchid Tech Park,Web,97,4,4.12,3.61,0.51
+2026-03-23,Orchid Tech Park,iOS,146,2,1.37,0.86,0.51
+2026-04-20,Maple Business Centre,Kiosk,88,5,5.68,5.19,0.49
+2026-03-16,Maple Business Centre,iOS,147,5,3.4,2.92,0.48
+2026-05-04,Maple Business Centre,iOS,215,8,3.72,3.24,0.48
+2026-06-01,Maple Business Centre,iOS,333,11,3.3,2.85,0.46
+2026-05-18,Pine Institute,Android,215,4,1.86,1.4,0.46
+2026-04-06,Maple Business Centre,Kiosk,64,2,3.13,2.7,0.42
+2026-05-25,Orchid Tech Park,Kiosk,120,3,2.5,2.08,0.42
+2026-03-16,Maple Business Centre,Android,249,8,3.21,2.8,0.41
+2026-04-13,Orchid Tech Park,Web,95,3,3.16,2.75,0.41
+2026-02-16,Orchid Tech Park,Android,157,8,5.1,4.7,0.4
+2026-04-20,Lotus Research Park,Android,238,9,3.78,3.43,0.35
+2026-06-08,Cedar University,iOS,259,9,3.47,3.14,0.34
+2026-04-13,Orchid Tech Park,Android,301,9,2.99,2.65,0.34
+2026-06-01,Pine Institute,Web,96,6,6.25,5.95,0.3
+2026-02-23,Maple Business Centre,Android,178,5,2.81,2.53,0.28
+2026-03-30,Orchid Tech Park,Android,276,8,2.9,2.62,0.28
+2026-05-11,Maple Business Centre,iOS,251,10,3.98,3.72,0.26
+2026-03-23,Orchid Tech Park,Android,267,7,2.62,2.38,0.24
+2026-03-09,Cedar University,Web,58,1,1.72,1.52,0.21
+2026-05-25,Maple Business Centre,Kiosk,109,3,2.75,2.59,0.17
+2026-03-09,Cedar University,iOS,92,2,2.17,2.02,0.15
+2026-06-01,Maple Business Centre,Kiosk,138,4,2.9,2.75,0.15
+2026-04-27,Maple Business Centre,iOS,216,7,3.24,3.09,0.15
+2026-03-23,Lotus Research Park,iOS,71,1,1.41,1.27,0.14
+2026-06-22,Pine Institute,Web,73,2,2.74,2.6,0.14
+2026-05-18,Lotus Research Park,Android,319,10,3.13,3.01,0.12
+2026-03-23,Cedar University,Web,72,2,2.78,2.67,0.11
+2026-04-27,Cedar University,Android,303,10,3.3,3.2,0.1
+2026-04-06,Maple Business Centre,Android,315,8,2.54,2.47,0.07
+2026-01-19,Maple Business Centre,Android,96,3,3.13,3.08,0.05
+2026-02-16,Orchid Tech Park,iOS,75,2,2.67,2.67,0.0
+2026-04-13,Orchid Tech Park,iOS,171,6,3.51,3.51,0.0
+2026-04-06,Pine Institute,Web,57,0,0.0,0.0,0.0
+2026-03-16,Pine Institute,iOS,59,1,1.69,1.69,0.0
+2026-05-04,Maple Business Centre,Android,411,15,3.65,3.68,-0.03
+2026-05-04,Maple Business Centre,Web,148,2,1.35,1.38,-0.03
+2026-06-01,Cedar University,Kiosk,106,2,1.89,1.92,-0.04
+2026-05-04,Orchid Tech Park,Android,437,10,2.29,2.33,-0.04
+2026-06-08,Orchid Tech Park,iOS,281,9,3.2,3.25,-0.05
+2026-06-22,Lotus Research Park,Kiosk,99,3,3.03,3.19,-0.16
+2026-06-22,Maple Business Centre,iOS,297,7,2.36,2.53,-0.17
+2026-05-18,Cedar University,Web,129,4,3.1,3.28,-0.18
+2026-06-08,Orchid Tech Park,Kiosk,122,5,4.1,4.27,-0.18
+2026-06-29,Maple Business Centre,Web,55,2,3.64,3.83,-0.19
+2026-03-09,Orchid Tech Park,iOS,112,4,3.57,3.81,-0.24
+2026-03-30,Maple Business Centre,Web,104,2,1.92,2.17,-0.25
+2026-04-06,Orchid Tech Park,Android,340,9,2.65,2.9,-0.25
+2026-05-18,Pine Institute,iOS,129,2,1.55,1.8,-0.25
+2026-06-01,Pine Institute,Android,287,7,2.44,2.71,-0.27
+2026-06-15,Pine Institute,Kiosk,59,1,1.69,1.96,-0.27
+2026-05-18,Lotus Research Park,iOS,172,5,2.91,3.18,-0.28
+2026-02-23,Orchid Tech Park,Android,166,8,4.82,5.1,-0.28
+2026-06-22,Maple Business Centre,Android,580,18,3.1,3.39,-0.29
+2026-06-15,Orchid Tech Park,Kiosk,105,4,3.81,4.1,-0.29
+2026-04-27,Orchid Tech Park,Web,140,5,3.57,3.88,-0.31
+2026-03-23,Maple Business Centre,Android,277,8,2.89,3.21,-0.32
+2026-05-18,Orchid Tech Park,iOS,250,8,3.2,3.52,-0.32
+2026-06-08,Maple Business Centre,iOS,337,10,2.97,3.3,-0.34
+2026-06-08,Lotus Research Park,Android,371,16,4.31,4.66,-0.35
+2026-03-16,Orchid Tech Park,Android,210,5,2.38,2.75,-0.37
+2026-06-22,Orchid Tech Park,Web,182,6,3.3,3.68,-0.39
+2026-03-30,Maple Business Centre,Android,283,7,2.47,2.89,-0.41
+2026-02-02,Orchid Tech Park,iOS,75,1,1.33,1.75,-0.42
+2026-06-15,Maple Business Centre,iOS,316,8,2.53,2.97,-0.44
+2026-06-08,Orchid Tech Park,Android,552,12,2.17,2.61,-0.44
+2026-05-25,Maple Business Centre,Android,563,19,3.37,3.83,-0.46
+2026-05-18,Maple Business Centre,Kiosk,116,3,2.59,3.06,-0.48
+2026-02-23,Cedar University,Android,170,3,1.76,2.26,-0.49
+2026-04-06,Lotus Research Park,Android,195,5,2.56,3.09,-0.52
+2026-04-27,Lotus Research Park,Android,276,9,3.26,3.78,-0.52
+2026-06-15,Orchid Tech Park,Android,547,9,1.65,2.17,-0.53
+2026-05-04,Pine Institute,Web,70,1,1.43,1.96,-0.53
+2026-04-27,Cedar University,iOS,147,5,3.4,3.95,-0.55
+2026-06-01,Lotus Research Park,iOS,200,8,4.0,4.55,-0.55
+2026-05-25,Orchid Tech Park,iOS,270,7,2.59,3.2,-0.61
+2026-06-01,Orchid Tech Park,Android,536,14,2.61,3.28,-0.67
+2026-05-11,Maple Business Centre,Web,160,1,0.63,1.35,-0.73
+2026-03-02,Maple Business Centre,Android,244,5,2.05,2.81,-0.76
+2026-04-20,Orchid Tech Park,iOS,183,5,2.73,3.51,-0.78
+2026-04-27,Maple Business Centre,Web,145,2,1.38,2.17,-0.79
+2026-05-25,Orchid Tech Park,Android,518,17,3.28,4.19,-0.9
+2026-04-20,Cedar University,Android,281,9,3.2,4.17,-0.96
+2026-03-30,Maple Business Centre,iOS,141,5,3.55,4.52,-0.97
+2026-06-08,Maple Business Centre,Web,197,3,1.52,2.51,-0.99
+2026-02-23,Orchid Tech Park,Web,54,2,3.7,4.76,-1.06
+2026-06-01,Cedar University,Web,161,8,4.97,6.08,-1.11
+2026-06-15,Pine Institute,Android,283,12,4.24,5.36,-1.12
+2026-03-23,Pine Institute,Android,138,5,3.62,4.76,-1.14
+2026-06-01,Maple Business Centre,Android,588,13,2.21,3.37,-1.16
+2026-05-11,Cedar University,Android,341,9,2.64,3.81,-1.17
+2026-05-11,Orchid Tech Park,iOS,227,8,3.52,4.69,-1.17
+2026-06-15,Cedar University,iOS,261,6,2.3,3.47,-1.18
+2026-06-15,Lotus Research Park,Android,386,12,3.11,4.31,-1.2
+2026-05-25,Orchid Tech Park,Web,191,3,1.57,2.79,-1.22
+2026-03-16,Orchid Tech Park,Web,66,0,0.0,1.27,-1.27
+2026-02-09,Cedar University,Android,129,6,4.65,5.93,-1.28
+2026-04-20,Maple Business Centre,iOS,194,6,3.09,4.44,-1.35
+2026-04-06,Orchid Tech Park,Web,109,3,2.75,4.12,-1.37
+2026-02-16,Maple Business Centre,iOS,85,2,2.35,3.75,-1.4
+2026-03-30,Lotus Research Park,iOS,78,0,0.0,1.41,-1.41
+2026-03-02,Lotus Research Park,Android,152,2,1.32,2.75,-1.44
+2026-03-16,Lotus Research Park,Android,144,5,3.47,4.93,-1.46
+2026-01-19,Orchid Tech Park,Android,83,3,3.61,5.08,-1.47
+2026-03-23,Lotus Research Park,Android,152,3,1.97,3.47,-1.5
+2026-03-02,Orchid Tech Park,iOS,105,4,3.81,5.32,-1.51
+2026-02-09,Orchid Tech Park,Android,149,7,4.7,6.25,-1.55
+2026-06-08,Lotus Research Park,Web,136,3,2.21,3.82,-1.61
+2026-04-06,Pine Institute,Android,134,4,2.99,4.62,-1.63
+2026-06-22,Pine Institute,Android,269,7,2.6,4.24,-1.64
+2026-05-25,Lotus Research Park,Android,341,5,1.47,3.13,-1.67
+2026-02-16,Lotus Research Park,iOS,55,0,0.0,1.69,-1.69
+2026-05-11,Lotus Research Park,Android,299,9,3.01,4.74,-1.73
+2026-05-18,Orchid Tech Park,Kiosk,96,2,2.08,3.85,-1.76
+2026-04-06,Maple Business Centre,iOS,173,3,1.73,3.55,-1.81
+2026-04-27,Pine Institute,Web,51,1,1.96,3.77,-1.81
+2026-03-30,Pine Institute,Web,51,0,0.0,1.85,-1.85
+2026-04-27,Orchid Tech Park,Android,387,9,2.33,4.19,-1.86
+2026-04-06,Cedar University,Android,262,5,1.91,3.85,-1.94
+2026-06-08,Lotus Research Park,iOS,194,4,2.06,4.0,-1.94
+2026-04-20,Maple Business Centre,Android,387,5,1.29,3.26,-1.97
+2026-03-23,Cedar University,iOS,92,2,2.17,4.17,-1.99
+2026-05-11,Maple Business Centre,Kiosk,98,3,3.06,5.05,-1.99
+2026-05-25,Cedar University,Android,408,8,1.96,4.03,-2.07
+2026-03-23,Maple Business Centre,Web,92,2,2.17,4.26,-2.08
+2026-03-09,Pine Institute,iOS,59,1,1.69,3.77,-2.08
+2026-04-13,Maple Business Centre,Web,131,1,0.76,2.91,-2.15
+2026-05-25,Cedar University,iOS,212,4,1.89,4.15,-2.26
+2026-05-04,Lotus Research Park,Web,88,2,2.27,4.55,-2.27
+2026-05-18,Pine Institute,Web,81,3,3.7,6.02,-2.32
+2026-03-02,Cedar University,Web,66,1,1.52,3.85,-2.33
+2026-06-29,Orchid Tech Park,Android,149,2,1.34,3.68,-2.34
+2026-06-15,Orchid Tech Park,Web,190,7,3.68,6.03,-2.35
+2026-04-27,Maple Business Centre,Kiosk,91,3,3.3,5.68,-2.39
+2026-02-02,Maple Business Centre,iOS,72,2,2.78,5.17,-2.39
+2026-02-16,Cedar University,Android,133,3,2.26,4.65,-2.4
+2026-03-23,Cedar University,Android,203,5,2.46,4.92,-2.45
+2026-03-09,Maple Business Centre,iOS,137,4,2.92,5.38,-2.46
+2026-05-18,Maple Business Centre,iOS,268,4,1.49,3.98,-2.49
+2026-02-16,Maple Business Centre,Android,198,5,2.53,5.14,-2.62
+2026-03-02,Orchid Tech Park,Android,183,4,2.19,4.82,-2.63
+2026-04-13,Cedar University,Web,97,2,2.06,4.71,-2.64
+2026-03-02,Lotus Research Park,iOS,55,0,0.0,2.67,-2.67
+2026-03-16,Orchid Tech Park,iOS,116,1,0.86,3.57,-2.71
+2026-04-20,Pine Institute,iOS,81,1,1.23,3.95,-2.71
+2026-06-15,Cedar University,Kiosk,90,1,1.11,3.85,-2.74
+2026-06-22,Cedar University,Android,478,11,2.3,5.09,-2.79
+2026-06-08,Lotus Research Park,Kiosk,73,1,1.37,4.17,-2.8
+2026-06-29,Lotus Research Park,Android,116,2,1.72,4.55,-2.82
+2026-02-02,Lotus Research Park,Android,111,3,2.7,5.56,-2.85
+2026-05-25,Lotus Research Park,Web,132,2,1.52,4.42,-2.91
+2026-02-23,Lotus Research Park,Android,109,3,2.75,5.67,-2.92
+2026-03-09,Maple Business Centre,Web,76,1,1.32,4.29,-2.97
+2026-04-20,Pine Institute,Android,157,1,0.64,3.68,-3.04
+2026-05-25,Cedar University,Kiosk,104,2,1.92,5.06,-3.14
+2026-06-22,Lotus Research Park,Web,140,3,2.14,5.3,-3.16
+2026-03-16,Lotus Research Park,Web,64,0,0.0,3.17,-3.17
+2026-03-09,Orchid Tech Park,Web,79,1,1.27,4.44,-3.18
+2026-03-09,Pine Institute,Android,109,2,1.83,5.05,-3.22
+2026-04-27,Lotus Research Park,iOS,128,1,0.78,4.2,-3.42
+2026-03-30,Lotus Research Park,Web,66,3,4.55,8.0,-3.45
+2026-05-25,Maple Business Centre,Web,175,3,1.71,5.23,-3.52
+2026-03-16,Lotus Research Park,iOS,79,1,1.27,4.82,-3.55
+2026-05-11,Cedar University,iOS,199,2,1.01,4.58,-3.57
+2026-05-11,Pine Institute,Android,214,3,1.4,5.08,-3.67
+2026-03-02,Maple Business Centre,Web,70,3,4.29,8.2,-3.91
+2026-05-11,Orchid Tech Park,Web,134,2,1.49,5.44,-3.95
+2026-04-13,Lotus Research Park,Web,69,1,1.45,5.45,-4.01
+2026-04-06,Cedar University,Web,85,4,4.71,8.75,-4.04
+2026-06-15,Maple Business Centre,Kiosk,128,4,3.13,7.21,-4.08
+2026-04-20,Orchid Tech Park,Kiosk,69,0,0.0,4.11,-4.11
+2026-03-23,Maple Business Centre,Kiosk,58,1,1.72,5.88,-4.16
+2026-06-22,Orchid Tech Park,iOS,312,5,1.6,5.78,-4.18
+2026-06-08,Cedar University,Web,146,1,0.68,4.97,-4.28
+2026-05-04,Pine Institute,iOS,102,0,0.0,4.3,-4.3
+2026-04-06,Cedar University,iOS,143,0,0.0,4.32,-4.32
+2026-06-15,Pine Institute,iOS,122,2,1.64,6.06,-4.42
+2026-03-09,Cedar University,Android,190,5,2.63,7.19,-4.55
+2026-02-23,Cedar University,iOS,69,0,0.0,4.62,-4.62
+2026-02-02,Pine Institute,Android,68,0,0.0,4.69,-4.69
+2026-05-04,Cedar University,Web,115,2,1.74,6.52,-4.78
+2026-06-08,Pine Institute,Web,99,1,1.01,6.25,-5.24
+2026-05-25,Lotus Research Park,Kiosk,62,1,1.61,7.04,-5.43
+2026-05-04,Orchid Tech Park,Kiosk,71,1,1.41,7.25,-5.84
+2026-02-02,Maple Business Centre,Android,136,2,1.47,7.38,-5.91
+2026-02-23,Pine Institute,Android,96,0,0.0,6.1,-6.1
+2026-04-06,Orchid Tech Park,Kiosk,63,1,1.59,7.81,-6.23
+2026-03-30,Pine Institute,iOS,76,0,0.0,7.69,-7.69
+2026-05-18,Maple Business Centre,Android,496,19,3.83,26.17,-22.34

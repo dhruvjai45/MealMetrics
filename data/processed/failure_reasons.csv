@@ -1,0 +1,6 @@
+status,failure_reason,orders
+cancelled,user_cancelled,598
+cancelled,long_wait,596
+cancelled,item_unavailable,586
+payment_failed,gateway_timeout,1111
+payment_failed,payment_declined,1081

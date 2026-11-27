@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: mealmetrics
+      POSTGRES_USER: mealmetrics
+      POSTGRES_PASSWORD: mealmetrics_dev
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - mealmetrics_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mealmetrics -d mealmetrics"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  mealmetrics_db:

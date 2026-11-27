@@ -1,0 +1,41 @@
+period,site_name,device,submitted_orders,failures,failure_pct
+incident week,Cedar University,Android,341,9,2.64
+prior week,Cedar University,Android,341,13,3.81
+incident week,Cedar University,Kiosk,72,3,4.17
+prior week,Cedar University,Kiosk,69,2,2.9
+incident week,Cedar University,Web,122,4,3.28
+prior week,Cedar University,Web,115,2,1.74
+incident week,Cedar University,iOS,199,2,1.01
+prior week,Cedar University,iOS,153,7,4.58
+incident week,Lotus Research Park,Android,299,9,3.01
+prior week,Lotus Research Park,Android,274,13,4.74
+incident week,Lotus Research Park,Kiosk,68,1,1.47
+prior week,Lotus Research Park,Kiosk,41,1,2.44
+incident week,Lotus Research Park,Web,125,4,3.2
+prior week,Lotus Research Park,Web,88,2,2.27
+incident week,Lotus Research Park,iOS,157,5,3.18
+prior week,Lotus Research Park,iOS,154,4,2.6
+incident week,Maple Business Centre,Android,470,123,26.17
+prior week,Maple Business Centre,Android,411,15,3.65
+incident week,Maple Business Centre,Kiosk,98,3,3.06
+prior week,Maple Business Centre,Kiosk,99,5,5.05
+incident week,Maple Business Centre,Web,160,1,0.63
+prior week,Maple Business Centre,Web,148,2,1.35
+incident week,Maple Business Centre,iOS,251,10,3.98
+prior week,Maple Business Centre,iOS,215,8,3.72
+incident week,Orchid Tech Park,Android,450,15,3.33
+prior week,Orchid Tech Park,Android,437,10,2.29
+incident week,Orchid Tech Park,Kiosk,104,4,3.85
+prior week,Orchid Tech Park,Kiosk,71,1,1.41
+incident week,Orchid Tech Park,Web,134,2,1.49
+prior week,Orchid Tech Park,Web,147,8,5.44
+incident week,Orchid Tech Park,iOS,227,8,3.52
+prior week,Orchid Tech Park,iOS,213,10,4.69
+incident week,Pine Institute,Android,214,3,1.4
+prior week,Pine Institute,Android,197,10,5.08
+incident week,Pine Institute,Kiosk,45,0,0.0
+prior week,Pine Institute,Kiosk,41,0,0.0
+incident week,Pine Institute,Web,83,5,6.02
+prior week,Pine Institute,Web,70,1,1.43
+incident week,Pine Institute,iOS,111,2,1.8
+prior week,Pine Institute,iOS,102,0,0.0

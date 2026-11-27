@@ -1,0 +1,36 @@
+site_name,event_name,sessions,overall_pct
+Cedar University,add_to_cart,16451,80.7
+Cedar University,app_open,20386,100.0
+Cedar University,checkout_started,14954,73.35
+Cedar University,menu_view,19160,93.99
+Cedar University,order_completed,12468,61.16
+Cedar University,order_submitted,13239,64.94
+Cedar University,payment_success,12799,62.78
+Lotus Research Park,add_to_cart,13470,80.54
+Lotus Research Park,app_open,16724,100.0
+Lotus Research Park,checkout_started,12258,73.3
+Lotus Research Park,menu_view,15743,94.13
+Lotus Research Park,order_completed,10134,60.6
+Lotus Research Park,order_submitted,10822,64.71
+Lotus Research Park,payment_success,10472,62.62
+Maple Business Centre,add_to_cart,21446,81.41
+Maple Business Centre,app_open,26342,100.0
+Maple Business Centre,checkout_started,19426,73.75
+Maple Business Centre,menu_view,24840,94.3
+Maple Business Centre,order_completed,15984,60.68
+Maple Business Centre,order_submitted,17213,65.34
+Maple Business Centre,payment_success,16569,62.9
+Orchid Tech Park,add_to_cart,19851,80.96
+Orchid Tech Park,app_open,24521,100.0
+Orchid Tech Park,checkout_started,18054,73.63
+Orchid Tech Park,menu_view,23016,93.86
+Orchid Tech Park,order_completed,15079,61.49
+Orchid Tech Park,order_submitted,15953,65.06
+Orchid Tech Park,payment_success,15440,62.97
+Pine Institute,add_to_cart,9669,80.39
+Pine Institute,app_open,12027,100.0
+Pine Institute,checkout_started,8800,73.17
+Pine Institute,menu_view,11291,93.88
+Pine Institute,order_completed,7400,61.53
+Pine Institute,order_submitted,7810,64.94
+Pine Institute,payment_success,7565,62.9

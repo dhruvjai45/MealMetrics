@@ -1,0 +1,10 @@
+check_name,violations
+order_total_mismatch,0
+vendor_site_mismatch,0
+item_vendor_mismatch,0
+sessions_before_signup,0
+missing_app_open,0
+order_event_mismatch,0
+submitted_event_without_order,0
+invalid_prep_status,0
+event_step_gap,0

@@ -1,0 +1,2 @@
+sessions,active_users,submitted_orders,completed_orders,conversion_pct,gmv_inr,aov_inr,payment_failure_pct,cancellation_pct
+100000,5000,65037,61065,61.06,8468710.0,138.68,3.37,2.83

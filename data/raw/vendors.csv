@@ -1,0 +1,21 @@
+vendor_id,site_id,vendor_name,cuisine
+1,1,Orchid North Indian,North Indian
+2,1,Orchid South Indian,South Indian
+3,1,Orchid Cafe,Cafe
+4,1,Orchid Quick Bites,Quick Bites
+5,2,Maple North Indian,North Indian
+6,2,Maple South Indian,South Indian
+7,2,Maple Cafe,Cafe
+8,2,Maple Quick Bites,Quick Bites
+9,3,Cedar North Indian,North Indian
+10,3,Cedar South Indian,South Indian
+11,3,Cedar Cafe,Cafe
+12,3,Cedar Quick Bites,Quick Bites
+13,4,Lotus North Indian,North Indian
+14,4,Lotus South Indian,South Indian
+15,4,Lotus Cafe,Cafe
+16,4,Lotus Quick Bites,Quick Bites
+17,5,Pine North Indian,North Indian
+18,5,Pine South Indian,South Indian
+19,5,Pine Cafe,Cafe
+20,5,Pine Quick Bites,Quick Bites

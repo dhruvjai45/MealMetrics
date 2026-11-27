@@ -1,0 +1,21 @@
+vendor_name,site_name,submitted_orders,completed_orders,gmv_inr,avg_prep_minutes,avg_rating,ratings_count,cancellation_pct
+Maple Quick Bites,Maple Business Centre,2446,2144,300845.0,16.5,3.71,674,9.04
+Lotus Quick Bites,Lotus Research Park,1525,1352,192000.0,16.4,3.77,424,8.53
+Pine Quick Bites,Pine Institute,1128,1065,148875.0,8.54,4.37,331,2.47
+Lotus South Indian,Lotus Research Park,3126,2946,390165.0,8.42,4.4,961,2.68
+Orchid South Indian,Orchid Tech Park,4528,4250,511510.0,8.42,4.39,1409,2.79
+Lotus North Indian,Lotus Research Park,3776,3558,577780.0,8.4,4.38,1160,2.39
+Orchid Cafe,Orchid Tech Park,3578,3413,444200.0,8.38,4.41,1152,1.78
+Cedar Cafe,Cedar University,2920,2737,335605.0,8.37,4.4,927,2.63
+Maple South Indian,Maple Business Centre,4976,4651,588090.0,8.36,4.38,1559,2.66
+Pine North Indian,Pine Institute,2733,2587,409825.0,8.35,4.35,837,2.04
+Maple Cafe,Maple Business Centre,3789,3559,459810.0,8.34,4.37,1154,2.65
+Orchid Quick Bites,Orchid Tech Park,2194,2076,290085.0,8.34,4.42,694,2.12
+Pine Cafe,Pine Institute,1694,1609,190260.0,8.34,4.34,518,1.89
+Cedar South Indian,Cedar University,3796,3580,457355.0,8.33,4.41,1157,2.64
+Maple North Indian,Maple Business Centre,6002,5630,843130.0,8.33,4.41,1856,2.56
+Orchid North Indian,Orchid Tech Park,5653,5340,850010.0,8.32,4.4,1772,2.41
+Pine South Indian,Pine Institute,2255,2139,270560.0,8.32,4.39,726,2.42
+Cedar North Indian,Cedar University,4649,4381,686180.0,8.31,4.39,1411,2.51
+Lotus Cafe,Lotus Research Park,2395,2278,282840.0,8.28,4.39,737,1.89
+Cedar Quick Bites,Cedar University,1874,1770,239585.0,8.27,4.39,635,2.59

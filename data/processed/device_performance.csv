@@ -1,0 +1,5 @@
+device,sessions,active_users,submitted_orders,completed_orders,conversion_pct,gmv_inr,aov_inr,payment_failure_pct,cancellation_pct
+Android,48296,4963,31395,29445,60.97,4084975.0,138.73,3.58,2.73
+Kiosk,9834,3765,6407,6006,61.07,835750.0,139.15,3.42,2.94
+Web,16735,4420,10834,10181,60.84,1412130.0,138.7,3.14,2.98
+iOS,25135,4710,16401,15433,61.4,2135855.0,138.4,3.11,2.88

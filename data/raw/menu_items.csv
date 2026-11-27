@@ -1,0 +1,81 @@
+item_id,vendor_id,item_name,category,price_paise
+1,1,Rajma Rice,Main,11500
+2,1,Thali,Main,15500
+3,1,Chole Kulche,Main,9000
+4,1,Lassi,Beverage,5500
+5,2,Masala Dosa,Main,11500
+6,2,Idli,Breakfast,6500
+7,2,Uttapam,Main,10000
+8,2,Filter Coffee,Beverage,4000
+9,3,Sandwich,Snack,11000
+10,3,Poha,Breakfast,5500
+11,3,Cold Coffee,Beverage,9500
+12,3,Brownie,Dessert,8000
+13,4,Veg Roll,Snack,10500
+14,4,Pasta,Main,13500
+15,4,Fruit Bowl,Snack,8500
+16,4,Lemonade,Beverage,4500
+17,5,Rajma Rice,Main,10500
+18,5,Thali,Main,15500
+19,5,Chole Kulche,Main,9000
+20,5,Lassi,Beverage,4500
+21,6,Masala Dosa,Main,11000
+22,6,Idli,Breakfast,7500
+23,6,Uttapam,Main,11000
+24,6,Filter Coffee,Beverage,4000
+25,7,Sandwich,Snack,11000
+26,7,Poha,Breakfast,5500
+27,7,Cold Coffee,Beverage,9500
+28,7,Brownie,Dessert,8000
+29,8,Veg Roll,Snack,10500
+30,8,Pasta,Main,14500
+31,8,Fruit Bowl,Snack,8000
+32,8,Lemonade,Beverage,4000
+33,9,Rajma Rice,Main,11000
+34,9,Thali,Main,16500
+35,9,Chole Kulche,Main,9500
+36,9,Lassi,Beverage,4500
+37,10,Masala Dosa,Main,11000
+38,10,Idli,Breakfast,7500
+39,10,Uttapam,Main,10500
+40,10,Filter Coffee,Beverage,4500
+41,11,Sandwich,Snack,10500
+42,11,Poha,Breakfast,5500
+43,11,Cold Coffee,Beverage,8500
+44,11,Brownie,Dessert,7500
+45,12,Veg Roll,Snack,9500
+46,12,Pasta,Main,13500
+47,12,Fruit Bowl,Snack,8000
+48,12,Lemonade,Beverage,4000
+49,13,Rajma Rice,Main,11000
+50,13,Thali,Main,16000
+51,13,Chole Kulche,Main,10000
+52,13,Lassi,Beverage,5000
+53,14,Masala Dosa,Main,11000
+54,14,Idli,Breakfast,7500
+55,14,Uttapam,Main,10500
+56,14,Filter Coffee,Beverage,5000
+57,15,Sandwich,Snack,10000
+58,15,Poha,Breakfast,6000
+59,15,Cold Coffee,Beverage,8500
+60,15,Brownie,Dessert,8000
+61,16,Veg Roll,Snack,10000
+62,16,Pasta,Main,14500
+63,16,Fruit Bowl,Snack,8500
+64,16,Lemonade,Beverage,4500
+65,17,Rajma Rice,Main,11500
+66,17,Thali,Main,15500
+67,17,Chole Kulche,Main,10000
+68,17,Lassi,Beverage,4500
+69,18,Masala Dosa,Main,11000
+70,18,Idli,Breakfast,7500
+71,18,Uttapam,Main,10000
+72,18,Filter Coffee,Beverage,4500
+73,19,Sandwich,Snack,10000
+74,19,Poha,Breakfast,5500
+75,19,Cold Coffee,Beverage,8500
+76,19,Brownie,Dessert,7500
+77,20,Veg Roll,Snack,10000
+78,20,Pasta,Main,14000
+79,20,Fruit Bowl,Snack,8500
+80,20,Lemonade,Beverage,4500
